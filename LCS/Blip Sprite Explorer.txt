@@ -1,5 +1,5 @@
 #Game: Liberty City Stories
-#Author: ~y~daniemun~w~
+#Author: ~y~daniemun
 #Version: v1.0
 #Category: Map
 #Date: 2025-11-29

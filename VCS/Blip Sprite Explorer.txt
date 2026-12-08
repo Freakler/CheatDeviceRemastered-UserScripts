@@ -1,5 +1,5 @@
 #Game: Vice City Stories
-#Author: ~h~daniemun~w~
+#Author: ~h~daniemun
 #Version: v1.0
 #Category: Map
 #Date: 2025-11-29
